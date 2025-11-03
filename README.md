@@ -40,6 +40,10 @@ It aims to give you alternative semantics, currently not available in the ecosys
 > :p merge { people = [{name = "bert"; age = 42;}]; } {people = updateOn "name" [{name = "bert"; age = 43;}]; }
 { people = [ { age = 43; name = "bert"; } ]; }
 
+# update entire array
+> :p merge { foo = [1 2 3]; } { foo = updateAll [4 5]; }
+{ foo = [ 4 5 ]; }
+
 # chaining
 > WithMichi = chainable {michelangelo = { age = 548; };}
 > WithRemi = chainable {rembrandt = { age = 417; };}
@@ -61,7 +65,7 @@ consider better factorizing your left hand side, instead. It's a symptom of poor
 ### Expressive Array Merge Decorations
 
 In the above examples prooving its simplicity, you already got to know the full instruction set
-of Dmerge to specify the array merge strategy on the right hand side: `append`, `prepend`, `update` & `updateOn`.
+of Dmerge to specify the array merge strategy on the right hand side: `append`, `prepend`, `update`, `updateOn` & `updateAll`.
 
 If you don't control the right hand side, but know it's structure, you can `decorate` it:
 

@@ -92,8 +92,11 @@ in
                 - rhs: ${typeOf rhs'} @ ${rhsFilePos}
 
                 Available array merge functions:
-                - data-merge.update [ idx ... ] [ v ... ]
                 - data-merge.append [ v ]
+                - data-merge.prepend [ v ]
+                - data-merge.update [ idx ... ] [ v ... ]
+                - data-merge.updateOn "key"
+                - data-merge.updateAll [ v ]
               ''
             # array function merge
             else if isList lhs' && isFunction rhs'

@@ -1,0 +1,2 @@
+#json
+{"ok":{"success":true,"value":{"a":{"b":[{"e":"e"}]}}},"ok2":{"success":true,"value":{"foo.yaml":{"bar":[4,5]}}},"ok3":{"success":true,"value":{"list":[]}}}
